@@ -1,0 +1,26 @@
+# Database locale + backup (dati, non codice — non versionati)
+data/
+
+# Artefatti di build degli aggiornamenti (rigenerabili)
+dist/
+
+# Dipendenze (nessuna a runtime)
+node_modules/
+
+# File d'ambiente locali
+.env
+.env.local
+.env.*.local
+
+# Log
+*.log
+
+# macOS
+.DS_Store
+
+# File locali di Claude Code (tooling personale, non versionato)
+CLAUDE.md
+.claude/
+
+# Script interno di migrazione una-tantum dal vecchio gestionale (non distribuito)
+scripts/migrate-from-taba.py

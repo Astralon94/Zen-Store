@@ -1,0 +1,18 @@
+{
+  "name": "zen-store",
+  "version": "0.3.5",
+  "license": "MIT",
+  "type": "module",
+  "description": "Zen-Store — gestionale di cassa self-hosted per bar e tabaccheria (Node + SQLite, zero dipendenze)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Astralon94/Zen-Store.git"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "reset-db": "node src/db.js --reset"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
