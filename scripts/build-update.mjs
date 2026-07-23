@@ -18,7 +18,7 @@ function elenca(dir, base = APP, out = []) {
     const p = join(dir, n);
     const st = statSync(p);
     if (st.isDirectory()) elenca(p, base, out);
-    else if (OK_EXT.test(n)) out.push(relative(base, p).replace(/\\/g, '/'));
+    else if (OK_EXT.test(n) || n === 'LICENSE') out.push(relative(base, p).replace(/\\/g, '/'));
   }
   return out;
 }
